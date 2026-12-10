@@ -73,7 +73,6 @@
 ### 🚀 Ventures
 
 - **ElyXen** — [elyxen.bd](https://www.elyxen.bd) — E-commerce, web & software development, business automation, LMS, restaurant / cafe management, digital marketing & SEO
-- **IMMI Coin** — [immicoin.cloud](https://immicoin.cloud)
 - **FutureVision Gateway** — International education & visa consultancy (Malaysia, Czech Republic, Slovakia)
 - **CryptoPedia Bangla** — YouTube crypto education, 26,000+ subscribers · Telegram: https://t.me/CryptopediaBangla
 
@@ -98,7 +97,6 @@
   <a href="https://github.com/Ashikur860"><img src="https://img.shields.io/badge/GitHub-Ashikur860-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://t.me/CryptopediaBangla"><img src="https://img.shields.io/badge/Telegram-CryptoPediaBangla-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://www.elyxen.bd"><img src="https://img.shields.io/badge/Website-ElyXen-00D4FF?style=for-the-badge&logo=google-chrome&logoColor=white" alt="ElyXen" /></a>
-  <a href="https://immicoin.cloud"><img src="https://img.shields.io/badge/IMMI_Coin-immicoin.cloud-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="IMMI Coin" /></a>
 </p>
 
 <p align="center">
