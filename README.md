@@ -63,10 +63,20 @@
 | [FutureVisionGateway](https://github.com/Ashikur860/FutureVisionGateway) | International education / visa consultancy platform | TypeScript |
 | [CryptoTradingview](https://github.com/Ashikur860/CryptoTradingview) | Crypto market analysis site | JavaScript |
 
-**📄 Publications & Research**
-- *Code-Mixed Bangla-English Sentiment and Emotion Analysis in YouTube News Comments: A Tailored Machine Learning Approach* — Accepted paper
-- Co-author, ICCIT 2026 — Explainable AutoML for early cognitive decline risk prediction
-- Research areas: blockchain healthcare systems, blockchain / IoT agricultural traceability, ECG & skin-lesion classification, agricultural disease detection & price forecasting
+**Research areas:** blockchain healthcare systems, blockchain / IoT agricultural traceability, ECG & skin-lesion classification, agricultural disease detection & price forecasting
+
+---
+
+### 📄 Publications
+
+1. **DeepStrokeGuard: Explainable and Deployable Deep Learning for Brain Stroke Detection with Class Imbalance Handling**  
+   Sayed Al Mahmud, Md. Siam Ahmed, Md. Ferdous Jaman, **Md. Ashikur Rahaman**, Md Mobinul Islam, and Sk Fahim Sadik  
+   *2026 International Conference on Power, Electronics, Communications, Computing, and Intelligent Infrastructure (PECCII)*, IEEE, 2026.  
+   DOI: [10.1109/PECCII70991.2026.11661895](https://doi.org/10.1109/PECCII70991.2026.11661895) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11661895)
+
+2. *Code-Mixed Bangla-English Sentiment and Emotion Analysis in YouTube News Comments: A Tailored Machine Learning Approach* — Accepted paper
+
+3. **CogniGuard-ML** — Explainable AutoML for early cognitive decline risk prediction, ICCIT 2026, Paper ID 264
 
 ---
 
