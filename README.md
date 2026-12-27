@@ -54,6 +54,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Urban-Waterlogged-AI](https://github.com/Ashikur860/Urban-Waterlogged-AI) | AI-driven urban waterlogging detection & risk mapping for Dhaka — Finalist, International AI Builders Congress 2026 | Python, TypeScript, YOLO |
 | [Blockchain-XAI-Diabetes-Prediction](https://github.com/Ashikur860/Blockchain-XAI-Diabetes-Prediction) | Blockchain-enabled explainable ML for diabetes risk prediction — 7 models, SHAP / LIME explanations | Python, ML, XAI |
 | [ChainTrust-XAI](https://github.com/Ashikur860/ChainTrust-XAI) | Bitcoin fraud detection with hybrid ensemble learning | Python |
 | [behavior-aware-blockchain-fraud-detection](https://github.com/Ashikur860/behavior-aware-blockchain-fraud-detection) | Temporal sequence modeling on the Elliptic Bitcoin dataset | Python |
