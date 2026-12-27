@@ -79,6 +79,15 @@
 
 3. **CogniGuard-ML** — Explainable AutoML for early cognitive decline risk prediction, ICCIT 2026, Paper ID 264
 
+4. **ICTRI 2026 accepted papers**
+   - *Leakage-Aware Explainable Deep Learning for PCOS Detection from Ultrasound Images: A Duplicate-Audited Benchmark* — Md. Ashikur Rahaman, Shahriar Nazim Tousif, SK Fahim Sadik
+   - *LesionMask-XAI: Leakage-Aware Skin Lesion Segmentation, Prediction and Classification* — Shahriar Nazim Tousif, Md. Ashikur Rahaman, MD Farhan Uddin Jibon
+   - *GanglionXAI: Leakage-Aware Ganglion Cyst Detection from Ultrasound (Synthetic Phantom Benchmark)* — Mahtab Hasan, Shahriar Nazim Tousif, Md. Ashikur Rahaman
+   - *Equivocal T2 First* (prostate MRI) — Farhan Jibon, Md. Ashikur Rahaman, SK Fahim Sadik
+   - *Clinical Photo First* (dermoscopy) — Jarif Hussain Polin, Farhan Jibon, Md. Ashikur Rahaman
+
+5. *TumorScope-XAI: Leakage-Aware Brain Tumor MRI Classification* — Md. Ashikur Rahaman, submitted to ICTRI 2026
+
 ---
 
 ### 🚀 Ventures
