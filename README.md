@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **3rd-year BSc CSE student** at Daffodil International University (DIU), graduating December 2027
+- 🎓 **4th-year BSc CSE student** at Daffodil International University (DIU), graduating December 2027
 - 🔬 **Research Assistant, Health Informatics Research Lab, DIU** — working on Mixture of Experts (MoE) in Large Language Models, and Blockchain + Explainable AI for Healthcare
 - 📺 **Creator, CryptoPedia Bangla** — crypto education on YouTube (**26,000+ subscribers**) & Telegram
 - 🚀 **Founder, ElyXen** — web / software development, business automation, LMS & restaurant management
