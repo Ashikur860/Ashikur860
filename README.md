@@ -55,6 +55,10 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [Urban-Waterlogged-AI](https://github.com/Ashikur860/Urban-Waterlogged-AI) | AI-driven urban waterlogging detection & risk mapping for Dhaka — Finalist, International AI Builders Congress 2026 | Python, TypeScript, YOLO |
+| [PCOS-Ultrasound-Leakage-Audit](https://github.com/Ashikur860/PCOS-Ultrasound-Leakage-Audit) | Duplicate-audited PCOS ultrasound benchmark — 100% scores exposed as dataset confounding, not clinical performance (ICTRI 2026) | Python, DL, XAI |
+| [LesionMask-XAI](https://github.com/Ashikur860/LesionMask-XAI) | Leakage-aware skin lesion segmentation + mask-guided classification, Dice 91.9% / ensemble 81.8% (ICTRI 2026) | Python, DL, XAI |
+| [GanglionXAI](https://github.com/Ashikur860/GanglionXAI) | Ganglion cyst detection on a labelled synthetic phantom benchmark with explanation auditing — not clinical (ICTRI 2026) | Python, DL, XAI |
+| [TumorScope-XAI](https://github.com/Ashikur860/TumorScope-XAI) | Leakage-aware brain tumor MRI classification, best ResNet50 95.06% benchmark (ICTRI 2026, submitted) | Python, DL, XAI |
 | [Blockchain-XAI-Diabetes-Prediction](https://github.com/Ashikur860/Blockchain-XAI-Diabetes-Prediction) | Blockchain-enabled explainable ML for diabetes risk prediction — 7 models, SHAP / LIME explanations | Python, ML, XAI |
 | [ChainTrust-XAI](https://github.com/Ashikur860/ChainTrust-XAI) | Bitcoin fraud detection with hybrid ensemble learning | Python |
 | [behavior-aware-blockchain-fraud-detection](https://github.com/Ashikur860/behavior-aware-blockchain-fraud-detection) | Temporal sequence modeling on the Elliptic Bitcoin dataset | Python |
